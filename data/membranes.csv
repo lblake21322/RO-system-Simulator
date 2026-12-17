@@ -1,0 +1,6 @@
+membrane_id,manufacturer,model,test_pressure_psi,permeate_lph,test_recovery,salt_rejection,test_temp_c,feed_ppm,feed_type,max_pressure_psi,max_feed_lpm,source_id
+M001,DuPont,TW30-1812-100HR,50,15.8,0.15,0.98,25,250,Softened tap water,150,7.6,S003
+M002,DuPont,BW60-1812-75,50,12.0,0.15,0.99,25,250,Softened tap water,150,7.6,S004
+M003,DuPont,TW30-1812-50HR,50,7.9,0.15,0.99,25,500,NaHCO3,150,7.6,S005
+M004,DuPont,TT-1812-50,60,7.9,0.15,0.98,25,250,NaCl,150,7.6,S006
+M005,DuPont,TW30-2521,225,51.25,0.08,0.995,25,2000,NaCl,600,22.71,S007

@@ -1,0 +1,6 @@
+pump_id,manufacturer,series,pumphead,pump_type,motor_type,voltage_v,supply_type,max_inlet_psi,source_id
+P001,Aquatec,8800,88X2,Diaphragm,Permanent Magnet,24,DC,60,S001
+P002,Aquatec,8800,88X1,Diaphragm,Permanent Magnet,24,DC,60,S001
+P003,Aquatec,8800,88X0,Diaphragm,Permanent Magnet,24,DC,60,S001
+P004,Aquatec,6800,68X1,Diaphragm,Permanent Magnet,12,DC,60,S002
+P005,Aquatec,6800,68X0,Diaphragm,Permanent Magnet,12,DC,60,S002
